@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, Download, Github, Linkedin, Mail, Sparkles } from "lucide-react";
 import { Particles } from "./Particles";
 import { TypingText } from "./TypingText";
+import prajwalPhoto from "@/assets/prajwal.png.asset.json";
 
 export function Hero() {
   return (
@@ -88,15 +89,13 @@ export function Hero() {
         >
           <div className="absolute inset-0 rounded-full bg-gradient-to-br from-primary to-primary-glow blur-3xl opacity-40" />
           <div className="glass relative h-full w-full overflow-hidden rounded-[2rem] p-1">
-            <div className="grid h-full w-full place-items-center rounded-[1.85rem] bg-gradient-to-br from-primary/20 via-card to-primary-glow/10">
-              <div className="text-center">
-                <div className="mx-auto grid h-32 w-32 place-items-center rounded-full bg-gradient-to-br from-primary to-primary-glow font-display text-5xl font-bold text-primary-foreground shadow-glow">
-                  PG
-                </div>
-                <p className="mt-4 text-xs uppercase tracking-[0.3em] text-muted-foreground">
-                  Photo Placeholder
-                </p>
-              </div>
+            <div className="relative h-full w-full overflow-hidden rounded-[1.85rem] bg-gradient-to-br from-primary/20 via-card to-primary-glow/10">
+              <img
+                src={prajwalPhoto.url}
+                alt="Prajwal G S"
+                className="h-full w-full object-cover"
+                loading="eager"
+              />
             </div>
           </div>
         </motion.div>
