@@ -84,7 +84,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Portfolio of Prajwal G S — B.Tech Computer Science student and full-stack developer building modern, AI-assisted web applications.",
       },
       { name: "author", content: "Prajwal G S" },
-      { property: "og:title", content: "Prajwal G S — Full-Stack Developer" },
+      { property: "og:title", content: "Prajwal G S — Full-Stack Developer & CS Student" },
       {
         property: "og:description",
         content:
@@ -93,6 +93,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "theme-color", content: "#0a0f1f" },
+      { name: "twitter:title", content: "Prajwal G S — Full-Stack Developer & CS Student" },
+      { name: "description", content: "Prajwal's Digital Hub is a personal portfolio website showcasing the skills and projects of a Computer Science student and aspiring Full-Stack Developer." },
+      { property: "og:description", content: "Prajwal's Digital Hub is a personal portfolio website showcasing the skills and projects of a Computer Science student and aspiring Full-Stack Developer." },
+      { name: "twitter:description", content: "Prajwal's Digital Hub is a personal portfolio website showcasing the skills and projects of a Computer Science student and aspiring Full-Stack Developer." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e0f0f30e-8c06-419a-8cc6-3686c77f3f13/id-preview-afb52e7d--e4ab93d2-7397-4883-9bb8-626b441c25c4.lovable.app-1781187237332.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e0f0f30e-8c06-419a-8cc6-3686c77f3f13/id-preview-afb52e7d--e4ab93d2-7397-4883-9bb8-626b441c25c4.lovable.app-1781187237332.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
